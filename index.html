@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Boy Offi9 Inc — something is coming</title>
+  <meta name="description" content="Boy Offi9 Inc. Something is coming.">
+  <style>
+    :root { --bg: #0a0a0f; --fg: #e8e8ef; --accent: #1E90FF; }
+    * { margin: 0; box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      background: var(--bg);
+      color: var(--fg);
+      font-family: ui-monospace, "SF Mono", "Cascadia Mono", Menlo, Consolas, monospace;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 1.5rem;
+    }
+    main { max-width: 34rem; }
+    .name {
+      font-size: clamp(1.4rem, 5vw, 2.2rem);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .name span { color: var(--accent); }
+    .soon {
+      margin-top: 1rem;
+      font-size: clamp(0.85rem, 3vw, 1.05rem);
+      color: #8a8a99;
+    }
+    .dot { display: inline-block; width: 0.5em; height: 0.5em; border-radius: 50%; background: var(--accent); margin-left: 0.35em; animation: pulse 1.6s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
+    footer { position: fixed; bottom: 1.25rem; left: 0; right: 0; font-size: 0.7rem; color: #55555f; letter-spacing: 0.1em; }
+    footer a { color: inherit; text-decoration: none; border-bottom: 1px solid #33333d; }
+    footer a:hover { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1 class="name">Boy Offi9 <span>Inc</span></h1>
+    <p class="soon">Something is coming<span class="dot" aria-hidden="true"></span></p>
+  </main>
+  <footer><a href="https://org.boy-offi9-inc.my.id">boy-offi9-inc.my.id</a></footer>
+</body>
+</html>
